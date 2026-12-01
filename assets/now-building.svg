@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="72" viewBox="0 0 880 72" role="img" aria-labelledby="t">
+  <title id="t">Now: making REWIND restore more of your apps, testing PR Reviewer on my own repos</title>
+  <defs>
+    <clipPath id="c1"><rect x="130" y="18" width="0" height="34">
+      <animate attributeName="width" values="0;384.0;384.0;0;0;0;0;0;0" keyTimes="0;0.18;0.40;0.46;0.5;0.68;0.90;0.96;1" dur="14s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="c2"><rect x="130" y="18" width="0" height="34">
+      <animate attributeName="width" values="0;0;0;0;0;345.6;345.6;0;0" keyTimes="0;0.18;0.40;0.46;0.5;0.68;0.90;0.96;1" dur="14s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+  <rect x="1" y="1" width="878" height="70" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <circle cx="68" cy="36" r="5" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="84" y="41" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#8b949e" letter-spacing="2">NOW</text>
+  <text x="130" y="42" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="16" fill="#c9d1d9" textLength="384.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">making REWIND restore more of your apps.</text>
+  <text x="130" y="42" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="16" fill="#c9d1d9" textLength="345.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">testing PR Reviewer on my own repos.</text>
+  <rect x="130" y="26" width="9" height="20" fill="#58a6ff">
+    <animate attributeName="x" values="130;514.0;514.0;130;130;475.6;475.6;130;130" keyTimes="0;0.18;0.40;0.46;0.5;0.68;0.90;0.96;1" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
