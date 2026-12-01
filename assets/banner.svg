@@ -12,7 +12,7 @@
     </linearGradient>
     <clipPath id="typeclip">
       <rect x="60" y="100" width="0" height="34">
-        <animate attributeName="width" values="0;421;421;0;0" keyTimes="0;0.38;0.72;0.84;1" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="421;421;0;0;421" keyTimes="0;0.55;0.675;0.75;1" dur="8s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
   </defs>
@@ -29,7 +29,7 @@
   <text x="60" y="125" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="18" fill="#c9d1d9" textLength="421" lengthAdjust="spacingAndGlyphs" clip-path="url(#typeclip)">Tools that remember so I don’t have to.</text>
 
   <rect x="60" y="104" width="10" height="22" fill="#58a6ff">
-    <animate attributeName="x" values="60;481;481;60;60" keyTimes="0;0.38;0.72;0.84;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="481;481;60;60;481" keyTimes="0;0.55;0.675;0.75;1" dur="8s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 
