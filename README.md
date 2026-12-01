@@ -1,7 +1,5 @@
 <img src="assets/banner.svg" alt="Rohan: tools that remember so I don’t have to" width="100%">
 
-# Rohan
-
 I build things when something annoys me.
 
 I kept losing unsaved work and forgetting what I was doing the day before, so I built REWIND: a time machine for Windows that remembers your activity and brings closed apps back. It doesn't restore everything yet. I'm fixing that.
