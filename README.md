@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Rohan: tools that remember so I don’t have to" width="100%">
 
-﻿# Rohan
+# Rohan
 
 I build things when something annoys me.
 
