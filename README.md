@@ -1,3 +1,5 @@
+<img src="assets/banner.svg" alt="Rohan: tools that remember so I don’t have to" width="100%">
+
 ﻿# Rohan
 
 I build things when something annoys me.
@@ -9,3 +11,13 @@ My AI agents (and I) kept changing ten files and forgetting to switch the featur
 One of its commits somehow ended up on XERJ's contributor page.
 
 Looking for work: strangedoctor073@gmail.com · portfolio: https://portfolio-website-virid-three-71.vercel.app/
+
+<img src="assets/stack.svg" alt="Tech I use: TypeScript, JavaScript, Python, C/Win32, SQL, Node.js, Electron, FastAPI, SQLite, GitHub Actions, Docker, Chrome MV3, Vitest" width="100%">
+
+<img src="assets/now-building.svg" alt="Now: making REWIND restore more of your apps, testing PR Reviewer on my own repos" width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strangedoctor073-alt/strangedoctor073-alt/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/strangedoctor073-alt/strangedoctor073-alt/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/strangedoctor073-alt/strangedoctor073-alt/output/github-snake.svg" />
+</picture>

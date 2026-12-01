@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-labelledby="t d">
+  <title id="t">Rohan: tools that remember so I don’t have to</title>
+  <desc id="d">Animated banner with a typing line and a timeline playhead that keeps rewinding.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="typeclip">
+      <rect x="60" y="100" width="0" height="34">
+        <animate attributeName="width" values="0;421;421;0;0" keyTimes="0;0.38;0.72;0.84;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="238" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+
+  <text x="700" y="48" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" fill="#58a6ff" letter-spacing="2">
+    ◀◀ REWIND
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="60" y="80" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#f0f6fc">Rohan</text>
+
+  <text x="60" y="125" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="18" fill="#c9d1d9" textLength="421" lengthAdjust="spacingAndGlyphs" clip-path="url(#typeclip)">Tools that remember so I don’t have to.</text>
+
+  <rect x="60" y="104" width="10" height="22" fill="#58a6ff">
+    <animate attributeName="x" values="60;481;481;60;60" keyTimes="0;0.38;0.72;0.84;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <g>
+    <rect x="110" y="168" width="60" height="12" rx="3" fill="#1f6feb" opacity="0.28"/>
+    <rect x="220" y="168" width="90" height="12" rx="3" fill="#1f6feb" opacity="0.28"/>
+    <rect x="350" y="168" width="50" height="12" rx="3" fill="#1f6feb" opacity="0.28"/>
+    <rect x="470" y="168" width="120" height="12" rx="3" fill="#1f6feb" opacity="0.28"/>
+    <rect x="640" y="168" width="70" height="12" rx="3" fill="#1f6feb" opacity="0.28"/>
+    <rect x="740" y="168" width="50" height="12" rx="3" fill="#1f6feb" opacity="0.28"/>
+    <line x1="60" y1="190" x2="820" y2="190" stroke="#30363d" stroke-width="2"/>
+    <line x1="60" y1="184" x2="60" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="80" y1="187" x2="80" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="100" y1="187" x2="100" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="120" y1="187" x2="120" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="140" y1="187" x2="140" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="160" y1="184" x2="160" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="180" y1="187" x2="180" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="200" y1="187" x2="200" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="220" y1="187" x2="220" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="240" y1="187" x2="240" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="260" y1="184" x2="260" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="280" y1="187" x2="280" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="300" y1="187" x2="300" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="320" y1="187" x2="320" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="340" y1="187" x2="340" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="360" y1="184" x2="360" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="380" y1="187" x2="380" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="400" y1="187" x2="400" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="420" y1="187" x2="420" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="440" y1="187" x2="440" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="460" y1="184" x2="460" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="480" y1="187" x2="480" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="500" y1="187" x2="500" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="520" y1="187" x2="520" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="540" y1="187" x2="540" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="560" y1="184" x2="560" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="580" y1="187" x2="580" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="600" y1="187" x2="600" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="620" y1="187" x2="620" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="640" y1="187" x2="640" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="660" y1="184" x2="660" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="680" y1="187" x2="680" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="700" y1="187" x2="700" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="720" y1="187" x2="720" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="740" y1="187" x2="740" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="760" y1="184" x2="760" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="780" y1="187" x2="780" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="800" y1="187" x2="800" y2="196" stroke="#30363d" stroke-width="1.5"/>
+    <line x1="820" y1="187" x2="820" y2="196" stroke="#30363d" stroke-width="1.5"/>
+  </g>
+
+  <g>
+    <rect x="820" y="150" width="110" height="50" fill="url(#trail)"/>
+    <line x1="820" y1="150" x2="820" y2="200" stroke="#58a6ff" stroke-width="2"/>
+    <circle cx="820" cy="150" r="5" fill="#58a6ff"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;-760 0" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.2 1" dur="6s" repeatCount="indefinite"/>
+  </g>
+</svg>
